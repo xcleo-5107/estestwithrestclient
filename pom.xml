@@ -24,7 +24,7 @@
 		<mybatis-plus.version>3.5.4</mybatis-plus.version>
 		<mysql.version>8.0.33</mysql.version>
 		<lombok.version>1.18.30</lombok.version>
-		<elasticsearch.version>7.17.6</elasticsearch.version>
+		<elasticsearch.version>7.12.1</elasticsearch.version>
 		<hutool-all.version>5.8.12</hutool-all.version>
 	</properties>
 	<modules>
